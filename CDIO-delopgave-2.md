@@ -9,7 +9,7 @@ Spillerne slår på skift med 2 terninger og lander på et felt med numrene fra 
 Spillerne starter med en pengebeholdning på 1000. Spillet er slut når en spiller når 3000. Spillet skal let kunne oversættes til andre sprog. Det skal være let at skifte til andre terninger.
 Vi vil gerne have at I holder jer for øje at vi gerne vil kunne bruge spilleren og hans pengebeholdning i andre spil.
 
-**Feltliste:**
+### **Feltliste**
 | Antal øjne | Feltnavn                  | Balanceændring |
 |:----------:|---------------------------|---------------:|
 | 2          | Tower                     | +250           |
