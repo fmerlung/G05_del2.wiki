@@ -1,9 +1,9 @@
-```
-public static void setTitleText(int fieldNumber, String title)
+
+`public static void setTitleText(int fieldNumber, String title)`
 Sets the title of a field on the board.
 fieldNumber : int [1:40]
 title : String (Mind the length!)
-```
+
 ```
 public static void setSubText(int fieldNumber, String subText)
 Sets the subText of a field on the board.
