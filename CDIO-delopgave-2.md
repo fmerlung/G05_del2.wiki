@@ -35,14 +35,14 @@ Der skal committes hver gang en delopgave er løst eller forbedret (dvs mindst �
 Med hver commit gives en kort beskrivelse, der forklarer, hvad der er blevet lavet. Det skal tilstræbes at committet kun indeholder relevante ændringer (andre ændringer, såsom formatering eller omstrukturering skal ske i et separat commit).
 Ligesom sidst, skal I sørge for kun at tjekke kode ind i masteren som er testet og kører. 
 
-### Projektlederens bemærkninger
+## Projektlederens bemærkninger
 Det er tilladt at lave udskrifter på engelsk, men vær konsekvent. 
 Overhold objektorienteret design principper. (NB.  [GRASP](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)) principperne Creator, Controller, Høj binding (High Cohesion), Information Expert, Lav kobling (Low Coupling) introduceres senere.
 Rapporten kunne have samme struktur som CDIO_del1
 Benyt de terninger I allerede har lavet.
 Vi vil foreslå, at I løser opgaven i følgende rækkefølge:
 
-### Krav og analyse
+## Krav og analyse
 Udarbejd følgende artifacts:
 Kravliste
 Use case diagram
@@ -50,7 +50,7 @@ Use case beskrivelser (alle i en brief-udgave og en central i en fully-udgave)
 Domænemodel
 Systemsekvensdiagram (beskriv kun de mest centrale operationer)
 
-### Design
+## Design
 Udarbejd følgende artifacts:
 Designklassediagram
 Sekvensdiagram (vælg kun de mest centrale klasser)
@@ -69,7 +69,7 @@ Lav det spil kunden har bedt om med de klasser I nu har.
 Hvis I vælger at bruge GUI’en kan I evt. benytte metoderne i Bilag 1.
 Husk at skrive en oversigt over pakkerne og deres klasser - klassernes ansvarsområder og evt. spændende funktioner. 
 
-### Test
+## Test
 Kunden ønsker at programmet er overbevisende afprøvet og ønsker at kunne gentage afprøvningen. 
 I skal have afprøvningskoden med i projektet (vi foreslår et antal JUnit tests).
 Lav en test der sandsynliggør at balancen aldrig kan blive negativ, uanset hvad hæv og indsæt metoderne bliver kaldt med.
