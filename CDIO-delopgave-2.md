@@ -50,7 +50,7 @@ Use case beskrivelser (alle i en brief-udgave og en central i en fully-udgave)
 Domænemodel
 Systemsekvensdiagram (beskriv kun de mest centrale operationer)
 
-### Design:
+### Design
 Udarbejd følgende artifacts:
 Designklassediagram
 Sekvensdiagram (vælg kun de mest centrale klasser)
