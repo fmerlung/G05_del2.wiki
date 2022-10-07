@@ -1,7 +1,8 @@
 ## Indledning
 
 IOOuterActive har fået endnu en opgave, og rollerne er de samme som sidst. I denne opgave skal I bl.a. vise, at I kan bruge klasser, relationer og GRASP.
-Kundens vision:
+
+## Kundens vision:
 
 Vi blev imponeret over jeres terningespil og vil derfor gerne have at I udvikler et nyt spil til os. Ligesom tidligere skal det være et spil mellem 2 personer, der kan spilles på maskinerne i DTU’s databarer, uden bemærkelsesværdige forsinkelser.
 Spillerne slår på skift med 2 terninger og lander på et felt med numrene fra 2 - 12. At lande på hvert af disse felter har en positiv eller negativ effekt på spillernes pengebeholdning. (Se den følgende feltoversigt), derudover udskrives en tekst omhandlende det aktuelle felt. Når en spiller lander på Goldmine kan der f.eks. udskrives: “Du har fundet guld i bjergene og sælger det for 650, du er rig!”.
@@ -25,7 +26,7 @@ Goldmine         +650
 
 I kan ligesom sidst benytte GUI’en hvis I har overskud til det. Husk at tilrette feltnavne i GUI'en vha. dennes metoder.
 
-### Versionering
+## Versionering
 Kunden ønsker efterfølgende at kunne arbejde videre på systemet og ønsker at kunne følge med i, hvordan udviklingen er foregået, herunder se de enkelte gruppemedlemmers bidrag. 
 
 I afleveringen skal I derfor også levere et GIT repository (mappen .git) hvor kunden kan se hvilke commits, der er foretaget, og af hvem. Plus en zipfil med IntelliJ-projektet. (Hvis man laver en zip-fil af projektmappen, bliver .git-mappen inkluderet helt automatisk) 
