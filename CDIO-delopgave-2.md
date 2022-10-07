@@ -11,19 +11,18 @@ Vi vil gerne have at I holder jer for øje at vi gerne vil kunne bruge spilleren
 
 ### Feltliste:
 | Antal øjne | Feltnavn                  | Balanceændring |
-|------------|---------------------------|----------------|
+|:----------:|---------------------------|---------------:|
 | 2          | Tower                     | +250           |
 | 3          | Crater                    | -100           |
 | 4          | Palace gates              | +100           |        
-Palace gates        +100
-Cold Desert         -20
-Walled city         +180
-Monastery         0
-Black cave         -70
-Huts in the mountain         +60
-The Werewall (werewolf-wall)        -80,    men spilleren får en ekstra tur.
-The pit         -50
-Goldmine         +650
+| 5          | Cold Desert               | -20            |
+| 6          | Walled city               | +180           |
+| 7          | Monastery                 | 0              |
+| 8          | Black cave                | -70            |
+| 9          | Huts in the mountain      | +60            |
+| 10         | The Werewall              | (extra turn) -80 |
+| 11         | The pit                   | -50            |
+| 12         | Goldmine                  | +650           |
 
 I kan ligesom sidst benytte GUI’en hvis I har overskud til det. Husk at tilrette feltnavne i GUI'en vha. dennes metoder.
 
