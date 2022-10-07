@@ -2,14 +2,14 @@
 
 IOOuterActive har fået endnu en opgave, og rollerne er de samme som sidst. I denne opgave skal I bl.a. vise, at I kan bruge klasser, relationer og GRASP.
 
-## Kundens vision:
+## Kundens vision
 
 Vi blev imponeret over jeres terningespil og vil derfor gerne have at I udvikler et nyt spil til os. Ligesom tidligere skal det være et spil mellem 2 personer, der kan spilles på maskinerne i DTU’s databarer, uden bemærkelsesværdige forsinkelser.
 Spillerne slår på skift med 2 terninger og lander på et felt med numrene fra 2 - 12. At lande på hvert af disse felter har en positiv eller negativ effekt på spillernes pengebeholdning. (Se den følgende feltoversigt), derudover udskrives en tekst omhandlende det aktuelle felt. Når en spiller lander på Goldmine kan der f.eks. udskrives: “Du har fundet guld i bjergene og sælger det for 650, du er rig!”.
 Spillerne starter med en pengebeholdning på 1000. Spillet er slut når en spiller når 3000. Spillet skal let kunne oversættes til andre sprog. Det skal være let at skifte til andre terninger.
 Vi vil gerne have at I holder jer for øje at vi gerne vil kunne bruge spilleren og hans pengebeholdning i andre spil.
 
-### Feltliste:
+**Feltliste:**
 | Antal øjne | Feltnavn                  | Balanceændring |
 |:----------:|---------------------------|---------------:|
 | 2          | Tower                     | +250           |
@@ -35,14 +35,14 @@ Der skal committes hver gang en delopgave er løst eller forbedret (dvs mindst �
 Med hver commit gives en kort beskrivelse, der forklarer, hvad der er blevet lavet. Det skal tilstræbes at committet kun indeholder relevante ændringer (andre ændringer, såsom formatering eller omstrukturering skal ske i et separat commit).
 Ligesom sidst, skal I sørge for kun at tjekke kode ind i masteren som er testet og kører. 
 
-### Projektlederens bemærkninger:
+### Projektlederens bemærkninger
 Det er tilladt at lave udskrifter på engelsk, men vær konsekvent. 
 Overhold objektorienteret design principper. (NB.  [GRASP](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)) principperne Creator, Controller, Høj binding (High Cohesion), Information Expert, Lav kobling (Low Coupling) introduceres senere.
 Rapporten kunne have samme struktur som CDIO_del1
 Benyt de terninger I allerede har lavet.
 Vi vil foreslå, at I løser opgaven i følgende rækkefølge:
 
-### Krav og analyse:
+### Krav og analyse
 Udarbejd følgende artifacts:
 Kravliste
 Use case diagram
