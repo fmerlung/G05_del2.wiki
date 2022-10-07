@@ -10,10 +10,11 @@ Spillerne starter med en pengebeholdning på 1000. Spillet er slut når en spill
 Vi vil gerne have at I holder jer for øje at vi gerne vil kunne bruge spilleren og hans pengebeholdning i andre spil.
 
 ### Feltliste:
-
-(Man kan ikke slå 1 med to terninger)
-Tower         +250
-Crater         -100
+| Antal øjne | Feltnavn                  | Balanceændring |
+|------------|---------------------------|----------------|
+| 2          | Tower                     | +250           |
+| 3          | Crater                    | -100           |
+| 4          | Palace gates              | +100           |        
 Palace gates        +100
 Cold Desert         -20
 Walled city         +180
