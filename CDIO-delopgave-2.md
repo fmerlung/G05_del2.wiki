@@ -75,6 +75,6 @@ I skal have afprøvningskoden med i projektet (vi foreslår et antal JUnit tests
 Lav en test der sandsynliggør at balancen aldrig kan blive negativ, uanset hvad hæv og indsæt metoderne bliver kaldt med.
 Tilføj andre relevante tests.
 
-### Konfiguration
+## Konfiguration
 Kunden ønsker at vide hvilke krav, der er til styresystemet og installerede programmer. 
 I skal derfor udfærdige en beskrivelse af minimumskrav og en vejledning i hvordan kildekoden compiles, installeres og afvikles. Dette inkluderer en beskrivelse af hvorledes koden importeres fra et git repository.
